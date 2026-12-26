@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Diego Bedolla Carrillo - Cybersecurity &amp; AppSec Resume</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.48in 0.52in;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: #111827;
+      font-size: 9.6pt;
+      line-height: 1.32;
+      background: #ffffff;
+    }
+    a { color: #111827; text-decoration: none; border-bottom: 0.5pt solid #9CA3AF; }
+    header {
+      text-align: center;
+      margin-bottom: 10pt;
+    }
+    header h1 {
+      font-size: 16.5pt;
+      font-weight: 700;
+      letter-spacing: 0.4pt;
+      margin-bottom: 3pt;
+    }
+    header .contact {
+      font-size: 8.2pt;
+      color: #374151;
+      white-space: nowrap;
+    }
+    section {
+      margin-bottom: 9pt;
+    }
+    section:last-child {
+      margin-bottom: 0;
+    }
+    h2 {
+      font-size: 10pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6pt;
+      border-bottom: 0.8pt solid #111827;
+      padding-bottom: 2pt;
+      margin-bottom: 5.5pt;
+    }
+    .entry {
+      margin-bottom: 7pt;
+    }
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10pt;
+    }
+    .row .left { flex: 1; }
+    .row .right {
+      white-space: nowrap;
+      text-align: right;
+      font-size: 8.8pt;
+      color: #374151;
+    }
+    .title { font-weight: 700; font-size: 9.8pt; }
+    .subtitle { color: #374151; }
+    .stack { color: #4B5563; font-size: 8.9pt; }
+    .meta { font-size: 9pt; color: #374151; margin-top: 1.5pt; }
+    ul {
+      margin-left: 13pt;
+      margin-top: 2.5pt;
+    }
+    li {
+      margin-bottom: 2.2pt;
+    }
+    li:last-child {
+      margin-bottom: 0;
+    }
+    .skills-list {
+      list-style: none;
+      margin-left: 0;
+      margin-top: 0;
+    }
+    .skills-list li {
+      margin-bottom: 2.5pt;
+      font-size: 9.2pt;
+    }
+
+    @media screen {
+      html { background: #F1F5F9; padding: 24px 16px 48px; }
+      body {
+        max-width: 8.5in;
+        margin: 0 auto;
+        padding: 0.48in 0.52in;
+        border: 1px solid rgba(15, 23, 42, 0.10);
+        border-radius: 8px;
+      }
+      .print-bar {
+        max-width: 8.5in;
+        margin: 0 auto 14px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+        font-size: 13px;
+        color: #475569;
+      }
+      .print-bar a { border: none; color: #1D4ED8; font-weight: 600; }
+      .print-btn {
+        background: #1D4ED8;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        padding: 8px 14px;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .print-btn:hover { background: #1E40AF; }
+    }
+    @media print {
+      .print-bar { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="print-bar"><a href="../">&larr; Back to portfolio</a><button class="print-btn" onclick="window.print()">Save as PDF / Print</button></div>
+  <header>
+    <h1>DIEGO BEDOLLA CARRILLO</h1>
+    <div class="contact">
+      Puebla / Mexico City, Mexico |
+      <a href="mailto:diegobedolca@gmail.com">diegobedolca@gmail.com</a> |
+      +52 5564817919 |
+      <a href="https://www.linkedin.com/in/diego-bedolla">linkedin.com/in/diego-bedolla</a> |
+      <a href="https://github.com/DiegoBCA">github.com/DiegoBCA</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="row">
+        <div class="left"><span class="title">Universidad de las Américas Puebla (UDLAP)</span></div>
+        <div class="right">Puebla, Mexico</div>
+      </div>
+      <div class="row">
+        <div class="left"><span class="subtitle">B.S. in Computer Systems Engineering (7th of 9 semesters, GPA: 9.1 / 10.0)</span></div>
+        <div class="right">Aug 2023 - Expected Dec 2027</div>
+      </div>
+      <div class="meta"><strong>Relevant Coursework:</strong> Computer Security, Operating Systems, Processor &amp; Memory Architecture, Artificial Intelligence, Computer Vision.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <ul class="skills-list">
+      <li><strong>Security &amp; Cryptography:</strong> Applied Cryptography (FIPS 180-4 SHA-256), Cryptographic Webhook Verification (standardwebhooks), Server-Side Validation (Zod), Concurrency Control, AI Agent Guardrails, Cloud Security Fundamentals (Google, Cisco)</li>
+      <li><strong>Languages &amp; Systems:</strong> Python, C, TypeScript, Linux (Basic), POSIX Threads (pthread), Bash, Verilog, Intel Quartus Prime</li>
+      <li><strong>Frameworks &amp; Testing:</strong> Next.js, FastAPI, pytest, Git / GitHub</li>
+      <li><strong>Spoken Languages:</strong> Spanish (Native), English (Professional Working, B2-C1), French (Elementary, A1)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="entry">
+      <div class="row">
+        <div class="left">
+          <span class="title">BestoPay: Payment Security &amp; Cryptographic Webhooks</span>
+          <span class="stack"> | TypeScript, Next.js 15, Zod, standardwebhooks, Supabase</span>
+        </div>
+        <div class="right">Dec 2026 | <a href="https://github.com/DiegoBCA/bestopay2000">GitHub</a> | <a href="https://bestopay2000.vercel.app">Demo</a></div>
+      </div>
+      <ul>
+        <li>Built a CoDi (Banxico) payment web app integrated with pey's live API using 100% server-side total calculation and strict Zod schema validation across API routes to prevent client-side price tampering.</li>
+        <li>Implemented cryptographic webhook verification (webhook-id, webhook-timestamp, webhook-signature over rawBody via standardwebhooks) with idempotent handlers to reject forged or replayed callbacks.</li>
+        <li>Prevented double-charging race conditions with 360-second optimistic item locking (409 Conflict) and automatic expiration rollback over HTTPS.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <div class="left">
+          <span class="title">Dual-FPGA SHA-256 Accelerator &amp; UART Integrity Check</span>
+          <span class="stack"> | Verilog, Intel Quartus Prime, MAX 10 FPGA, UART 8N1</span>
+        </div>
+        <div class="right">May 2026 | <a href="https://github.com/DiegoBCA/SHA-256_FPGA">GitHub</a></div>
+      </div>
+      <ul>
+        <li>Wrote a standalone FIPS 180-4 SHA-256 core in Verilog with 512-bit padding and a 16-word sliding window, computing hashes in <strong>67 clock cycles at 50 MHz</strong> without an external processor.</li>
+        <li>Connected two DE10-Lite boards over parameterizable 115,200 bps UART (with metastability synchronizers and 40 ms RX timeout) to verify 33-byte frames in real time and flag tampered digests via hardware LEDs.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <div class="left">
+          <span class="title">SIGMA IA: Guardrails &amp; Risk Gates for Autonomous AI Agent</span>
+          <span class="stack"> | Python, FastAPI, MCP, NVIDIA NIM, pytest</span>
+        </div>
+        <div class="right">Sep 2026 | <a href="https://github.com/DiegoBCA/AlpacaAI">GitHub</a> | <a href="https://alpaca-ai-sigma.vercel.app">Demo</a></div>
+      </div>
+      <ul>
+        <li>Built a backend Risk Gates layer intercepting autonomous LLM calls across 35+ Model Context Protocol (MCP) trading tools to enforce instrument allowlists and maximum exposure caps.</li>
+        <li>Logged auditable reasoning traces and blocked policy attempts in local async storage, verified with pytest unit and MCP integration tests.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <div class="left">
+          <span class="title">Linux POSIX Concurrency &amp; Race Condition Simulator</span>
+          <span class="stack"> | C, Linux, POSIX Threads (pthread), Semaphores, Bash</span>
+        </div>
+        <div class="right">May 2026 | <a href="https://github.com/DiegoBCA/OS-concurrency-simulator">GitHub</a></div>
+      </div>
+      <ul>
+        <li>Wrote a multi-threaded C simulation on Linux reproducing deterministic race conditions (-O0) and fixing them with POSIX counting semaphores and mutexes for mutual exclusion and FIFO access.</li>
+        <li>Automated before/after Bash benchmarks to verify zero state corruption and compare throughput and turnaround times.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certifications &amp; Honors</h2>
+    <ul>
+      <li><strong>Cloud &amp; Cybersecurity Credentials:</strong> Strategies for Cloud Security Risk Management, Introduction to Security Principles in Cloud Computing, and Cloud Security Risks (Google); Introduction to Cybersecurity (Cisco).</li>
+      <li><strong>AMD ROCm Certified Associate</strong> (AMD): GPU and heterogeneous computing ecosystem.</li>
+      <li><strong>Galactic Problem Solver</strong>, NASA Space Apps Challenge (2025, 2026).</li>
+    </ul>
+  </section>
+</body>
+</html>

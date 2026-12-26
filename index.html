@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diego Bedolla Carrillo — AI &amp; Cybersecurity Engineer</title>
+  <meta name="description" content="Engineering portfolio of Diego Bedolla Carrillo: Applied AI, Autonomous Agents (MCP), Computer Vision, Application Security, and Hardware Cryptography." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Diego Bedolla</span>
+        <span class="brand-sep">/</span>
+        <span class="brand-role" data-i18n="brandRole">AI &amp; Security</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#credentials" data-i18n="navCredentials">Credentials</a>
+        <a href="#skills" data-i18n="navSkills">Stack</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="es">ES</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <p class="eyebrow" data-i18n="eyebrow">Puebla / Mexico City &middot; Open to Remote &amp; Mexico Roles</p>
+      <h1 data-i18n="heroTitle">Engineering applied AI systems and verifiable security controls.</h1>
+      <p class="hero-lead" data-i18n="heroLead">
+        Computer Systems Engineering student at UDLAP (9.1/10.0 GPA) building guardrailed AI agents, CPU-efficient computer vision pipelines, secure CoDi payment workflows, and FIPS 180-4 hardware cryptography.
+      </p>
+
+      <div class="hero-actions">
+        <a id="primaryCvLink" href="./cv/CV_AI_EN.pdf" target="_blank" rel="noopener" class="btn btn-primary">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span data-i18n="ctaPrimary">Download AI CV (PDF)</span>
+        </a>
+
+        <a id="secondaryCvLink" href="./cv/CV_Cybersecurity_EN.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          <span data-i18n="ctaSecondary">Cybersecurity CV</span>
+        </a>
+
+        <div class="social-links">
+          <a href="https://github.com/DiegoBCA" target="_blank" rel="noopener" class="text-link">GitHub</a>
+          <a href="https://www.linkedin.com/in/diego-bedolla" target="_blank" rel="noopener" class="text-link">LinkedIn</a>
+          <a href="mailto:diegobedolca@gmail.com" class="text-link">Email</a>
+        </div>
+      </div>
+
+      <dl class="facts-strip">
+        <div class="fact">
+          <dt data-i18n="factGpaLabel">Academic Standing</dt>
+          <dd class="mono-num">9.1 / 10.0 &middot; UDLAP</dd>
+        </div>
+        <div class="fact">
+          <dt data-i18n="factCertLabel">GPU &amp; Security</dt>
+          <dd>AMD ROCm &middot; Google &middot; Cisco</dd>
+        </div>
+        <div class="fact">
+          <dt data-i18n="factHonorsLabel">Hackathons</dt>
+          <dd class="mono-num">2&times; NASA Space Apps (2025, 2026)</dd>
+        </div>
+        <div class="fact">
+          <dt data-i18n="factLangLabel">Languages</dt>
+          <dd data-i18n="factLangValue">ES (Native) &middot; EN (B2–C1)</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <div>
+          <h2 data-i18n="projectsTitle">Selected Engineering Work</h2>
+          <p class="section-sub" data-i18n="projectsSub">Verifiable systems with source code, reproducible benchmarks, or live deployments.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Project track filter">
+          <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filterAll">All</button>
+          <button type="button" class="filter-tab" data-filter="ai" role="tab" aria-selected="false" data-i18n="filterAi">AI &amp; ML</button>
+          <button type="button" class="filter-tab" data-filter="security" role="tab" aria-selected="false" data-i18n="filterSec">Cybersecurity</button>
+          <button type="button" class="filter-tab" data-filter="systems" role="tab" aria-selected="false" data-i18n="filterSys">Hardware &amp; Systems</button>
+        </div>
+      </div>
+
+      <div id="projectList" class="project-list" aria-live="polite"></div>
+    </section>
+
+    <!-- Credentials -->
+    <section id="credentials" class="section">
+      <div class="section-head">
+        <div>
+          <h2 data-i18n="credentialsTitle">Education, Certifications &amp; Honors</h2>
+          <p class="section-sub" data-i18n="credentialsSub">Formal foundations paired with industry cloud, security, and GPU credentials.</p>
+        </div>
+      </div>
+
+      <div class="list-table">
+        <div class="list-row">
+          <div class="list-date mono-num">2023 – 2027</div>
+          <div class="list-body">
+            <h3 data-i18n="eduDegree">B.S. in Computer Systems Engineering</h3>
+            <p class="muted">Universidad de las Américas Puebla (UDLAP) &middot; GPA 9.1 / 10.0</p>
+            <p class="detail" data-i18n="eduCourses">Coursework: Artificial Intelligence, Computer Vision, Computer Security, Operating Systems, Processor &amp; Memory Architecture.</p>
+          </div>
+        </div>
+
+        <div class="list-row">
+          <div class="list-date mono-num">AMD</div>
+          <div class="list-body">
+            <h3>AMD ROCm Certified Associate</h3>
+            <p class="muted" data-i18n="certAmdDesc">GPU and heterogeneous computing ecosystem for AI and scientific workloads.</p>
+          </div>
+        </div>
+
+        <div class="list-row">
+          <div class="list-date mono-num">Google / Cisco</div>
+          <div class="list-body">
+            <h3 data-i18n="certSecTitle">Cloud &amp; Cybersecurity Credentials</h3>
+            <p class="muted">Strategies for Cloud Security Risk Management &middot; Introduction to Security Principles in Cloud Computing &middot; Cloud Security Risks (Google) &middot; Introduction to Cybersecurity (Cisco).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificates & Awards Visual Gallery -->
+      <div class="certs-block">
+        <div class="certs-head">
+          <div>
+            <h3 class="certs-title" data-i18n="galleryTitle">Certificates &amp; Recognition Gallery</h3>
+            <p class="muted" data-i18n="gallerySub">Click any certificate to inspect it in full resolution.</p>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Certificate category filter">
+            <button type="button" class="cert-tab is-active" data-cert-filter="all" role="tab" aria-selected="true" data-i18n="certFilterAll">All (16)</button>
+            <button type="button" class="cert-tab" data-cert-filter="ai" role="tab" aria-selected="false" data-i18n="certFilterAi">AI &amp; AMD</button>
+            <button type="button" class="cert-tab" data-cert-filter="honors" role="tab" aria-selected="false" data-i18n="certFilterHonors">Hackathons</button>
+            <button type="button" class="cert-tab" data-cert-filter="other" role="tab" aria-selected="false" data-i18n="certFilterOther">Other</button>
+          </div>
+        </div>
+        <div id="certGrid" class="cert-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Technical Stack -->
+    <section id="skills" class="section">
+      <div class="section-head">
+        <div>
+          <h2 data-i18n="skillsTitle">Technical Stack</h2>
+          <p class="section-sub" data-i18n="skillsSub">Organized by domain so hiring teams can scan relevance quickly.</p>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3 data-i18n="skillAi">AI, ML &amp; Computer Vision</h3>
+          <p>Python, OpenCV, MediaPipe, scikit-learn, NumPy, SciPy, Pandas, NVIDIA NIM, Google Gemini API, Groq, Model Context Protocol (MCP), AI Guardrails, AMD ROCm.</p>
+        </div>
+        <div class="skill-group">
+          <h3 data-i18n="skillSec">Cybersecurity &amp; AppSec</h3>
+          <p>Applied Cryptography (FIPS 180-4 SHA-256), Cryptographic Webhook Verification (standardwebhooks), Server-Side Validation, Idempotency, Concurrency Control, Cloud Security Fundamentals.</p>
+        </div>
+        <div class="skill-group">
+          <h3 data-i18n="skillBackend">Web, Backend &amp; Tools</h3>
+          <p>FastAPI, Next.js 15, React 19, TypeScript, Zod, Linux (Basic), pytest, Git / GitHub, Vercel, Supabase.</p>
+        </div>
+        <div class="skill-group">
+          <h3 data-i18n="skillHw">Hardware &amp; Low-Level Systems</h3>
+          <p>C, POSIX Threads (pthread), Verilog, VHDL, Intel Quartus Prime, Xilinx Vivado, FPGA Synthesis (.xdc), RISC-V Architecture, UART.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-last">
+      <div class="contact-box">
+        <div>
+          <h2 data-i18n="contactTitle">Let’s talk about AI or Security roles</h2>
+          <p class="section-sub" data-i18n="contactSub">Available for junior/entry-level positions remotely worldwide or with high-bar engineering teams in Mexico.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:diegobedolca@gmail.com" class="btn btn-primary">diegobedolca@gmail.com</a>
+          <a href="https://github.com/DiegoBCA" target="_blank" rel="noopener" class="btn btn-secondary">github.com/DiegoBCA</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; <span class="mono-num">2026</span> Diego Bedolla Carrillo</span>
+      <span class="muted" data-i18n="footerNote">Built with semantic HTML, CSS &amp; vanilla JS.</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Certificates -->
+  <div id="certModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle" class="modal-title"></h3>
+          <p id="modalMeta" class="modal-meta mono-num"></p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <img id="modalImg" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

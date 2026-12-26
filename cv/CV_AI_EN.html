@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Diego Bedolla Carrillo - AI &amp; ML Resume</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.48in 0.52in;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: #111827;
+      font-size: 9.6pt;
+      line-height: 1.32;
+      background: #ffffff;
+    }
+    a { color: #111827; text-decoration: none; border-bottom: 0.5pt solid #9CA3AF; }
+    header {
+      text-align: center;
+      margin-bottom: 10pt;
+    }
+    header h1 {
+      font-size: 16.5pt;
+      font-weight: 700;
+      letter-spacing: 0.4pt;
+      margin-bottom: 3pt;
+    }
+    header .contact {
+      font-size: 8.2pt;
+      color: #374151;
+      white-space: nowrap;
+    }
+    section {
+      margin-bottom: 9pt;
+    }
+    section:last-child {
+      margin-bottom: 0;
+    }
+    h2 {
+      font-size: 10pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6pt;
+      border-bottom: 0.8pt solid #111827;
+      padding-bottom: 2pt;
+      margin-bottom: 5.5pt;
+    }
+    .entry {
+      margin-bottom: 7pt;
+    }
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10pt;
+    }
+    .row .left { flex: 1; }
+    .row .right {
+      white-space: nowrap;
+      text-align: right;
+      font-size: 8.8pt;
+      color: #374151;
+    }
+    .title { font-weight: 700; font-size: 9.8pt; }
+    .subtitle { color: #374151; }
+    .stack { color: #4B5563; font-size: 8.9pt; }
+    .meta { font-size: 9pt; color: #374151; margin-top: 1.5pt; }
+    ul {
+      margin-left: 13pt;
+      margin-top: 2.5pt;
+    }
+    li {
+      margin-bottom: 2.2pt;
+    }
+    li:last-child {
+      margin-bottom: 0;
+    }
+    .skills-list {
+      list-style: none;
+      margin-left: 0;
+      margin-top: 0;
+    }
+    .skills-list li {
+      margin-bottom: 2.5pt;
+      font-size: 9.2pt;
+    }
+
+    @media screen {
+      html { background: #F1F5F9; padding: 24px 16px 48px; }
+      body {
+        max-width: 8.5in;
+        margin: 0 auto;
+        padding: 0.48in 0.52in;
+        border: 1px solid rgba(15, 23, 42, 0.10);
+        border-radius: 8px;
+      }
+      .print-bar {
+        max-width: 8.5in;
+        margin: 0 auto 14px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+        font-size: 13px;
+        color: #475569;
+      }
+      .print-bar a { border: none; color: #1D4ED8; font-weight: 600; }
+      .print-btn {
+        background: #1D4ED8;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        padding: 8px 14px;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .print-btn:hover { background: #1E40AF; }
+    }
+    @media print {
+      .print-bar { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="print-bar"><a href="../">&larr; Back to portfolio</a><button class="print-btn" onclick="window.print()">Save as PDF / Print</button></div>
+  <header>
+    <h1>DIEGO BEDOLLA CARRILLO</h1>
+    <div class="contact">
+      Puebla / Mexico City, Mexico |
+      <a href="mailto:diegobedolca@gmail.com">diegobedolca@gmail.com</a> |
+      +52 5564817919 |
+      <a href="https://www.linkedin.com/in/diego-bedolla">linkedin.com/in/diego-bedolla</a> |
+      <a href="https://github.com/DiegoBCA">github.com/DiegoBCA</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="row">
+        <div class="left"><span class="title">Universidad de las Américas Puebla (UDLAP)</span></div>
+        <div class="right">Puebla, Mexico</div>
+      </div>
+      <div class="row">
+        <div class="left"><span class="subtitle">B.S. in Computer Systems Engineering (7th of 9 semesters, GPA: 9.1 / 10.0)</span></div>
+        <div class="right">Aug 2023 - Expected Dec 2027</div>
+      </div>
+      <div class="meta"><strong>Relevant Coursework:</strong> Artificial Intelligence, Computer Vision, Computer Security, Operating Systems, Processor &amp; Memory Architecture.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <ul class="skills-list">
+      <li><strong>Languages:</strong> Python, TypeScript, C</li>
+      <li><strong>AI, ML &amp; Vision:</strong> OpenCV, MediaPipe, scikit-learn, NumPy, SciPy, Pandas, LLM APIs (NVIDIA NIM, Gemini), Model Context Protocol (MCP), AMD ROCm</li>
+      <li><strong>Frameworks &amp; Tools:</strong> FastAPI, Next.js, React, Zod, pytest, Linux (Basic), Git / GitHub</li>
+      <li><strong>Spoken Languages:</strong> Spanish (Native), English (Professional Working, B2-C1), French (Elementary, A1)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="entry">
+      <div class="row">
+        <div class="left">
+          <span class="title">2D Hand Landmark Tracking &amp; Grasp Event Detection (CPU-Only)</span>
+          <span class="stack"> | Python 3.11, MediaPipe, OpenCV, NumPy, SciPy</span>
+        </div>
+        <div class="right">Nov 2026 | <a href="https://github.com/DiegoBCA/Artificial_Vision_Hands">GitHub</a></div>
+      </div>
+      <ul>
+        <li>Built a CPU-only computer vision pipeline with conditional CIELAB/CLAHE low-light enhancement, adaptive 1:1 ROI cropping with YCrCb skin rescue, Kalman-guided Lucas-Kanade optical flow, and Savitzky-Golay smoothing.</li>
+        <li>Ran a controlled ablation study on 10 DexYCB sequences, improving detection rate from <strong>88.09% to 92.18%</strong>, cutting landmark jitter by <strong>29%</strong> (3.82 to 2.71 px/f&sup2;), and lifting grasp Event F1 from <strong>72.96% to 88.31%</strong> (documented in an IEEE-format report).</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <div class="left">
+          <span class="title">SIGMA IA: Autonomous Options Trading Agent (Hackathon)</span>
+          <span class="stack"> | Python, FastAPI, NVIDIA NIM, MCP, React, pytest</span>
+        </div>
+        <div class="right">Sep 2026 | <a href="https://github.com/DiegoBCA/AlpacaAI">GitHub</a> | <a href="https://alpaca-ai-sigma.vercel.app">Demo</a></div>
+      </div>
+      <ul>
+        <li>Built an autonomous 60-second loop paper-trading agent for the LabLab.ai x Alpaca Hackathon (2026) using NVIDIA NIM (DeepSeek V4 Pro) and a native MCP client connected to 35+ Alpaca tools over stdio.</li>
+        <li>Added a backend Risk Gates layer that intercepts agent tool calls to enforce risk tiers and exposure limits, tested with pytest unit and MCP integration suites.</li>
+        <li>Connected an async FastAPI backend and React dashboard to inspect reasoning logs, P&amp;L, and blocked actions live.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <div class="left">
+          <span class="title">BestoPay: CoDi Payment App &amp; Gemini Receipt Scanner</span>
+          <span class="stack"> | Next.js 15, TypeScript, Gemini API, Zod, Supabase</span>
+        </div>
+        <div class="right">Dec 2026 | <a href="https://github.com/DiegoBCA/bestopay2000">GitHub</a> | <a href="https://bestopay2000.vercel.app">Demo</a></div>
+      </div>
+      <ul>
+        <li>Integrated Google Gemini multimodal receipt scanning with strict Zod schemas to extract itemized restaurant dishes and prices from photos.</li>
+        <li>Connected the web app to pey's live CoDi (Banxico) API with server-side totals, 360-second item locking (409 Conflict), and cryptographically verified webhooks.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <div class="left">
+          <span class="title">Wine Quality Classification &amp; PCA Ablation Pipeline</span>
+          <span class="stack"> | Python, scikit-learn, Pandas, NumPy, Matplotlib</span>
+        </div>
+        <div class="right">Apr 2025 | <a href="https://github.com/DiegoBCA/wine_selector">GitHub</a></div>
+      </div>
+      <ul>
+        <li>Built a leak-free classification pipeline on UCI Wine Quality (6,497 samples, stratified 80/20 split), reaching <strong>0.9104 ROC-AUC</strong> (0.9141 +/- 0.0135 5-fold CV) and <strong>88.46% Accuracy</strong> with Random Forest.</li>
+        <li>Evaluated PCA reduction (11 to 9 features, 95%+ variance), t-SNE, K-Means, and precision/recall trade-offs against class-balanced SVC.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certifications &amp; Honors</h2>
+    <ul>
+      <li><strong>AMD ROCm Certified Associate</strong> (AMD): GPU and heterogeneous computing ecosystem for AI workloads.</li>
+      <li><strong>Galactic Problem Solver</strong>, NASA Space Apps Challenge (2025, 2026): co-built NeoSphere (3D astronomy &amp; asteroid impact simulator).</li>
+      <li><strong>Cloud &amp; Cybersecurity Credentials:</strong> Cloud Security Risk Management, Security Principles in Cloud Computing, Cloud Security Risks (Google); Introduction to Cybersecurity (Cisco).</li>
+    </ul>
+  </section>
+</body>
+</html>
