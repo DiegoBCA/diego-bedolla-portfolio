@@ -29,9 +29,11 @@ const TRANSLATIONS = {
       "Coursework: Artificial Intelligence, Computer Vision, Computer Security, Operating Systems, Processor & Memory Architecture.",
     certAmdDesc: "GPU and heterogeneous computing ecosystem for AI and scientific workloads.",
     certSecTitle: "Cloud & Cybersecurity Credentials",
+    badgesTitle: "Verified Digital Badges",
+    badgesSub: "Issued by AMD, Cisco Networking Academy, and AWS Educate.",
     galleryTitle: "Certificates & Recognition Gallery",
     gallerySub: "Click any certificate to inspect it in full resolution.",
-    certFilterAll: "All (16)",
+    certFilterAll: "All (17)",
     certFilterAi: "AI & AMD",
     certFilterHonors: "Hackathons",
     certFilterOther: "Other",
@@ -79,9 +81,11 @@ const TRANSLATIONS = {
       "Materias clave: Inteligencia Artificial, Visión por Computadora, Seguridad Informática, Sistemas Operativos, Arquitectura de Procesadores y Memoria.",
     certAmdDesc: "Ecosistema GPU y cómputo heterogéneo para cargas de IA y cómputo científico.",
     certSecTitle: "Credenciales en Nube y Ciberseguridad",
+    badgesTitle: "Insignias Digitales Verificadas",
+    badgesSub: "Emitidas por AMD, Cisco Networking Academy y AWS Educate.",
     galleryTitle: "Galería de Certificados y Reconocimientos",
     gallerySub: "Haz clic en cualquier certificado para verlo en alta resolución.",
-    certFilterAll: "Todos (16)",
+    certFilterAll: "Todos (17)",
     certFilterAi: "IA y AMD",
     certFilterHonors: "Hackathons",
     certFilterOther: "Otros",
@@ -252,7 +256,65 @@ const PROJECTS = [
   }
 ];
 
+const BADGES = [
+  {
+    id: "badge-amd-rocm",
+    issuer: "AMD AI Academy",
+    date: "Sep 2026 – 2028",
+    title: {
+      en: "AMD ROCm Certified Associate",
+      es: "AMD ROCm Certified Associate"
+    },
+    img: "./assets/badges/amd-rocm.png",
+    fullImg: "./assets/certs/amd-rocm-certified-associate.jpg"
+  },
+  {
+    id: "badge-cisco-cyber",
+    issuer: "Cisco Networking Academy",
+    date: "Verified",
+    title: {
+      en: "Introduction to Cybersecurity",
+      es: "Introduction to Cybersecurity"
+    },
+    img: "./assets/badges/cisco-cybersecurity.png",
+    fullImg: "./assets/badges/cisco-cybersecurity.png"
+  },
+  {
+    id: "badge-cisco-ai",
+    issuer: "Cisco Networking Academy",
+    date: "Verified",
+    title: {
+      en: "Introduction to Modern AI",
+      es: "Introduction to Modern AI"
+    },
+    img: "./assets/badges/cisco-modern-ai.png",
+    fullImg: "./assets/badges/cisco-modern-ai.png"
+  },
+  {
+    id: "badge-aws-genai",
+    issuer: "AWS Educate",
+    date: "Trained",
+    title: {
+      en: "Introduction to Generative AI",
+      es: "Introduction to Generative AI"
+    },
+    img: "./assets/badges/aws-generative-ai.png",
+    fullImg: "./assets/badges/aws-generative-ai.png"
+  }
+];
+
 const CERTIFICATES = [
+  {
+    id: "amd-rocm-cert",
+    category: "ai",
+    issuer: "AMD AI Academy",
+    date: "Sep 2026",
+    title: {
+      en: "AMD ROCm Certified Associate (Official Certificate)",
+      es: "AMD ROCm Certified Associate (Certificado Oficial)"
+    },
+    img: "./assets/certs/amd-rocm-certified-associate.jpg"
+  },
   {
     id: "google-gemini",
     category: "ai",
@@ -427,7 +489,45 @@ function applyTranslations() {
   });
   updateCvLinks();
   renderProjects();
+  renderBadges();
   renderCertificates();
+}
+
+function renderBadges() {
+  const grid = document.getElementById("badgeGrid");
+  if (!grid) return;
+  grid.innerHTML = BADGES.map(
+    (b) => `
+      <button type="button" class="badge-item" data-badge-id="${b.id}">
+        <div class="badge-img-wrap">
+          <img src="${b.img}" alt="${b.title[currentLang]}" loading="lazy" />
+        </div>
+        <div class="badge-meta">
+          <span class="cert-issuer">${b.issuer}</span>
+          <span class="cert-name">${b.title[currentLang]}</span>
+        </div>
+      </button>
+    `
+  ).join("");
+
+  grid.querySelectorAll(".badge-item").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const b = BADGES.find((x) => x.id === btn.dataset.badgeId);
+      if (b) openModalWith(b.title[currentLang], `${b.issuer} · ${b.date}`, b.fullImg);
+    });
+  });
+}
+
+function openModalWith(title, meta, src) {
+  const modal = document.getElementById("certModal");
+  if (!modal) return;
+  document.getElementById("modalTitle").textContent = title;
+  document.getElementById("modalMeta").textContent = meta;
+  const img = document.getElementById("modalImg");
+  img.src = src;
+  img.alt = title;
+  modal.hidden = false;
+  document.body.style.overflow = "hidden";
 }
 
 function renderCertificates() {
@@ -461,15 +561,8 @@ function renderCertificates() {
 
 function openCertModal(id) {
   const cert = CERTIFICATES.find((c) => c.id === id);
-  const modal = document.getElementById("certModal");
-  if (!cert || !modal) return;
-  document.getElementById("modalTitle").textContent = cert.title[currentLang];
-  document.getElementById("modalMeta").textContent = `${cert.issuer} · ${cert.date}`;
-  const img = document.getElementById("modalImg");
-  img.src = cert.img;
-  img.alt = cert.title[currentLang];
-  modal.hidden = false;
-  document.body.style.overflow = "hidden";
+  if (!cert) return;
+  openModalWith(cert.title[currentLang], `${cert.issuer} · ${cert.date}`, cert.img);
 }
 
 function closeCertModal() {
